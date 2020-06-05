@@ -1,4 +1,6 @@
-## Home
+## Support the project
+
+If you like the project and want to support the developers please do a donation for them.
 
 #### Client link download: 
 
