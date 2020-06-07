@@ -2,6 +2,8 @@
 
 If you like the project and want to support the developers please do a donation for them.
 
+[![Paypal](https://www.paypalobjects.com/en_US/FR/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HV8K6E8U6F3E2&source=url)
+
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 <input type="hidden" name="cmd" value="_s-xclick" />
 <input type="hidden" name="hosted_button_id" value="HV8K6E8U6F3E2" />
