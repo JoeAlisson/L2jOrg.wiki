@@ -26,3 +26,7 @@ Build gradlew with distZip option (it will create all the project in build -> di
 
 #### Launch
 * [donwload](files/launchL2.zip "launch.zip")
+
+
+#### Discord
+https://discord.gg/RbPgE5V
