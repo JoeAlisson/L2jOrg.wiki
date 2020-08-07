@@ -24,7 +24,7 @@ If you like the project and want to support the developers please do a donation 
 Build gradlew with distZip option (it will create all the project in build -> distribution folder)
 
 
-#### Launch
+#### Test Server Launch
 * [donwload](files/launchL2.zip "launch.zip")
 
 
