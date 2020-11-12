@@ -11,11 +11,11 @@ If you like the project and want to support the developers please do a donation 
 <img alt="" border="0" src="https://www.paypal.com/en_FR/i/scr/pixel.gif" width="1" height="1" />
 </form>
 
-##REQUIREMENTS:
+## REQUIREMENTS:
 
-Java 14
-MySql 8
-Client protocol 272 or 286
+* Java 14
+* MySql 8
+* Client protocol 272 or 286
 
 #### Client link download: 
 
