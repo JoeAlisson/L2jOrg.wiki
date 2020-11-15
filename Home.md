@@ -18,7 +18,7 @@ If you like the project and want to support the developers please do a donation 
 * Client protocol 272 or 286
 
 #### Client link download: 
-https://mega.nz/file/L1RjzQYI#kX4hzx_qhXfqxk5NGW3tRQftn8Vtnk398EWbDSRHAGU62
+https://alldebrid.fr/service/?url=https%3A%2F%2Fmega.nz%2Ffile%2FL1RjzQYI%23kX4hzx_qhXfqxk5NGW3tRQftn8Vtnk398EWbDSRHAGU
 
 #### Compile server (IntelliJ)
 
