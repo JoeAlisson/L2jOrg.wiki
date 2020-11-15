@@ -18,10 +18,7 @@ If you like the project and want to support the developers please do a donation 
 * Client protocol 272 or 286
 
 #### Client link download: 
-
-**# SELECT AMERICA**
-* https://www.lineage2.com/
-* http://launcher.patcher.ncsoft.com/NCLauncher2_Installer.exe?_ga=2.148199218.445639870.1587125561-1880533732.1584608362
+https://mega.nz/file/L1RjzQYI#kX4hzx_qhXfqxk5NGW3tRQftn8Vtnk398EWbDSRHAGU62
 
 #### Compile server (IntelliJ)
 
